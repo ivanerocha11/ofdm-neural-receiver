@@ -12,7 +12,7 @@ simulation against it.
 |---|---|---|
 | ✓ | `01_circular_convolution` | Why a cyclic prefix makes a multipath channel look circular to the DFT |
 | ✓ | `02_qpsk_awgn` | QPSK in Gaussian noise: simulated bit error rate against theory |
-| | `03_ofdm_awgn` | The OFDM transmitter and receiver, and the cost of the prefix |
+| ✓ | `03_ofdm_awgn` | The OFDM transmitter and receiver, and the cost of the prefix |
 | | `04` | Multipath channels with known channel state |
 | | `05` | Channel estimation from pilots |
 | | `06` | A neural receiver, compared with classical estimation |
